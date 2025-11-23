@@ -1,0 +1,7 @@
+C:\Users\RIVERA\Downloads\GROUP 1 GAME PROJECT\Number Rush\Number Rush\bin\Debug\Number Rush.exe.config
+C:\Users\RIVERA\Downloads\GROUP 1 GAME PROJECT\Number Rush\Number Rush\bin\Debug\Number Rush.exe
+C:\Users\RIVERA\Downloads\GROUP 1 GAME PROJECT\Number Rush\Number Rush\bin\Debug\Number Rush.pdb
+C:\Users\RIVERA\Downloads\GROUP 1 GAME PROJECT\Number Rush\Number Rush\obj\Debug\Number Rush.csproj.AssemblyReference.cache
+C:\Users\RIVERA\Downloads\GROUP 1 GAME PROJECT\Number Rush\Number Rush\obj\Debug\Number Rush.csproj.CoreCompileInputs.cache
+C:\Users\RIVERA\Downloads\GROUP 1 GAME PROJECT\Number Rush\Number Rush\obj\Debug\Number Rush.exe
+C:\Users\RIVERA\Downloads\GROUP 1 GAME PROJECT\Number Rush\Number Rush\obj\Debug\Number Rush.pdb
